@@ -8,3 +8,6 @@ By Durga Prasad
 ## Level 2
 - Task 3: Responsive design using media queries in a separate CSS file
 - Task 4: Interactive button that changes the background color using JavaScript
+## Level 3
+- Task 5: API integration using fetch() to display users from JSONPIaceholder
+- Task 6: From styling and client-side validation using CSS and JavaScript
