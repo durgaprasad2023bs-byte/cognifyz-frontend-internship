@@ -1,0 +1,41 @@
+body {
+  font-family: Arial;
+  background-color: lightblue;
+}
+
+form {
+  background-color: yellow;
+  width: 300px;
+  margin: 50px auto;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+h2 {
+  text-align: center;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  box-sizing: border-box;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: red;
+  color: white;
+  border: none;
+}
+
+.error {
+  color: green;
+  font-size: 13px;
+}
+
+#success {
+  color: pink;
+  text-align: center;
+}
